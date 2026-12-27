@@ -56,8 +56,10 @@ repos:
     hooks:
       - id: codespell
         args:
-          - --skip .git,*.json,*.yml,*.yaml,CHANGELOG.md,node_modules
-          - --ignore-words-list competitor,researcher,gemini,typescript,react,express,api,AI,http,https
+          - --skip
+          - .git,*.json,*.yml,*.yaml,CHANGELOG.md,node_modules
+          - --ignore-words-list
+          - competitor,researcher,gemini,typescript,react,express,api,AI,http,https
           - --check-filenames
           - --check-hidden
 
