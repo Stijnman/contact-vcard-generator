@@ -17,11 +17,23 @@ def normalize_phone(phone: str) -> str:
         phone = "+" + phone
     return phone
 
+def escape_vcard_text(value: str) -> str:
+    """Escape literal text so it cannot change the vCard field structure."""
+    return (
+        value.replace("\\", "\\\\")
+        .replace("\r\n", "\n")
+        .replace("\r", "\n")
+        .replace("\n", r"\n")
+        .replace(";", r"\;")
+        .replace(",", r"\,")
+    )
+
+
 def make_vcard(contact: dict) -> str:
-    fn = contact.get("fn", "Unknown").strip()
+    fn = escape_vcard_text(contact.get("fn", "Unknown").strip())
     tel = normalize_phone(contact.get("tel", ""))
-    note = contact.get("note", "").strip()
-    email = contact.get("email", "").strip()
+    note = escape_vcard_text(contact.get("note", "").strip())
+    email = escape_vcard_text(contact.get("email", "").strip())
 
     lines = [
         "BEGIN:VCARD",
