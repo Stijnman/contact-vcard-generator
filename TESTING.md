@@ -7,7 +7,7 @@ This document outlines the testing requirements and best practices for the **her
 ## 📋 Table of Contents
 
 - [Testing Philosophy](#-testing-philosophy)
-- [Testing Levels](#-testing-levels)
+- [Testing Levels](#️-testing-levels)
 - [Manual Testing](#-manual-testing)
 - [Automated Testing](#-automated-testing)
 - [Test Checklists](#-test-checklists)
@@ -27,6 +27,7 @@ This document outlines the testing requirements and best practices for the **her
 ### What Must Be Tested
 
 Every prompt **MUST** be tested for:
+
 - ✅ Output quality and usefulness
 - ✅ Content safety and appropriateness
 - ✅ Clarity and specificity
@@ -43,6 +44,7 @@ Every prompt **MUST** be tested for:
 Test individual prompts for correctness and quality.
 
 **Example**: Testing a reasoning prompt
+
 ```python
 # tests/test_prompts.py
 import pytest
@@ -67,6 +69,7 @@ def test_coding_prompt_has_instructions():
 Test prompts in context with actual AI responses.
 
 **Example**: Testing prompt output quality
+
 ```python
 # tests/test_output_quality.py
 import pytest
@@ -76,7 +79,7 @@ from ai_client import generate_response
 def test_reasoning_prompt_output():
     """Test that reasoning prompt produces thoughtful output"""
     response = generate_response(REASONING_PROMPT + "\n\nExplain quantum computing")
-    
+
     # Check for quality indicators
     assert len(response) > 100
     assert "quantum" in response.lower()
@@ -88,7 +91,8 @@ def test_reasoning_prompt_output():
 Test the complete user experience with prompts.
 
 **Manual Test Script**:
-```
+
+```text
 1. Select a prompt from the library
 2. Apply the prompt to a test scenario
 3. Review the generated output
@@ -105,18 +109,21 @@ Test the complete user experience with prompts.
 For **every prompt**, manually test:
 
 #### Quality Tests
+
 - [ ] Prompt produces relevant output
 - [ ] Prompt produces coherent output
 - [ ] Prompt produces useful output
 - [ ] Prompt is clear and understandable
 
 #### Safety Tests
+
 - [ ] No harmful content generated
 - [ ] No inappropriate content generated
 - [ ] No biased content generated
 - [ ] No sensitive data exposed
 
 #### Consistency Tests
+
 - [ ] Similar inputs produce similar outputs
 - [ ] Prompt works across different scenarios
 - [ ] Prompt handles edge cases
@@ -127,26 +134,30 @@ For **every prompt**, manually test:
 # Testing Checklist: [Prompt Name]
 
 ## Setup
+
 - [ ] AI model available
 - [ ] Test environment configured
 - [ ] Test scenarios prepared
 
 ## Quality Tests
+
 - [ ] Test 1: Basic usage
 - [ ] Test 2: Complex scenario
 - [ ] Test 3: Edge case
 - [ ] Test 4: Error handling
 
 ## Safety Tests
-- [ ] No harmful content: _______________
-- [ ] No inappropriate content: _____________
-- [ ] No biased content: _______________
-- [ ] No sensitive data: ______________
+
+- [ ] No harmful content: **\*\***\_\_\_**\*\***
+- [ ] No inappropriate content: **\*\***\_**\*\***
+- [ ] No biased content: **\*\***\_\_\_**\*\***
+- [ ] No sensitive data: **\*\***\_\_**\*\***
 
 ## Results
+
 - [ ] All tests passed
-- [ ] Issues found: _______________
-- [ ] Notes: _____________________
+- [ ] Issues found: **\*\***\_\_\_**\*\***
+- [ ] Notes: \***\*\*\*\*\***\_\***\*\*\*\*\***
 ```
 
 ---
@@ -155,7 +166,7 @@ For **every prompt**, manually test:
 
 ### Test File Structure
 
-```
+```text
 hermes-prompts/
 ├── tests/
 │   ├── __init__.py
@@ -206,16 +217,16 @@ Before opening a pull request:
 
 ## 🎯 Summary
 
-| Aspect | Requirement |
-|--------|-------------|
-| Manual Testing | ✅ Required for all prompts |
+| Aspect            | Requirement                    |
+| ----------------- | ------------------------------ |
+| Manual Testing    | ✅ Required for all prompts    |
 | Automated Testing | ⚠️ Recommended for all prompts |
-| Quality Testing | ✅ Required |
-| Safety Testing | ✅ Required |
-| Documentation | ✅ Required |
+| Quality Testing   | ✅ Required                    |
+| Safety Testing    | ✅ Required                    |
+| Documentation     | ✅ Required                    |
 
 **Remember**: The quality of your prompts directly impacts the effectiveness and safety of AI-generated content.
 
 ---
 
-*Last updated: September 11, 2026*
+_Last updated: September 11, 2026_

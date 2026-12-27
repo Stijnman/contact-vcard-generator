@@ -10,13 +10,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+
 - Comprehensive documentation and CI/CD configuration
 - SKILL.md, STATUS.md, CONTRIBUTORS.md, TESTING.md, CONTRIBUTING.md
 - CODE_OF_CONDUCT.md, SECURITY.md, CHANGELOG.md
 - .gitignore, .pre-commit-config.yaml, .markdownlint.json, .secrets.baseline
-- .github/ISSUE_TEMPLATE/* and .github/PULL_REQUEST_TEMPLATE.md
+- .github/ISSUE_TEMPLATE/\* and .github/PULL_REQUEST_TEMPLATE.md
 - .github/workflows/test.yml
 
 ---
 
-*Changelog started: September 11, 2026*
+_Changelog started: September 11, 2026_

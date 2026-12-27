@@ -17,7 +17,7 @@ Fixes/Closes # (issue number)
 - [ ] Test addition/improvement
 - [ ] Dependency update
 - [ ] UI/UX improvement
-- [ ] Other: _______________
+- [ ] Other: **\*\***\_\_\_**\*\***
 
 ## 📝 Detailed Changes
 

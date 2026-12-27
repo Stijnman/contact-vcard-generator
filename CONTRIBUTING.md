@@ -29,6 +29,7 @@ We are committed to providing a welcoming and inspiring community for all.
 ### Reporting Issues
 
 If you find an issue with a prompt, please [open an issue](https://github.com/Stijnman/hermes-prompts/issues/new) with:
+
 - Clear description of the problem
 - Which prompt is affected
 - What happened vs what you expected
@@ -37,6 +38,7 @@ If you find an issue with a prompt, please [open an issue](https://github.com/St
 ### Suggesting Enhancements
 
 For feature requests or improvements:
+
 1. Check existing issues for duplicates
 2. Open a new issue with:
    - Detailed description of the enhancement
@@ -78,14 +80,18 @@ Every prompt should follow this structure:
 
 **Prompt**:
 ```
+
 [The actual prompt text goes here]
-```
+
+```text
 
 **Example Usage**:
 ```
+
 User: [example input]
 AI: [example output]
-```
+
+```text
 
 **Notes**:
 - Any additional notes or warnings
@@ -94,6 +100,7 @@ AI: [example output]
 ### Prompt Requirements
 
 Every new prompt **MUST** include:
+
 1. Clear name and purpose
 2. Usage guidelines (when to use/when not to use)
 3. The prompt text itself
@@ -103,6 +110,7 @@ Every new prompt **MUST** include:
 ### Content Guidelines
 
 **DO:**
+
 - Use clear, concise language
 - Include specific instructions
 - Add context when helpful
@@ -110,6 +118,7 @@ Every new prompt **MUST** include:
 - Add safety disclaimers when needed
 
 **DON'T:**
+
 - Include sensitive or personal data
 - Request inappropriate information
 - Encourage illegal or unethical behavior
@@ -143,12 +152,14 @@ Every new prompt **MUST** include:
 All contributions **MUST** be tested. At minimum:
 
 ### Manual Testing
+
 - [ ] Prompt works with valid inputs
 - [ ] Prompt handles edge cases
 - [ ] Prompt produces quality output
 - [ ] Prompt is safe and appropriate
 
 ### Documentation
+
 - [ ] Prompt is properly documented
 - [ ] Examples are clear
 - [ ] Usage guidelines are provided
@@ -175,7 +186,7 @@ git checkout -b feature/your-prompt-name
 
 Follow [Conventional Commits](https://www.conventionalcommits.org/) format:
 
-```
+```text
 feat: add new reasoning prompt for complex problems
 fix: correct typo in coding prompt
 docs: update README with new prompts
@@ -183,6 +194,7 @@ test: add tests for new prompts
 ```
 
 **Guidelines:**
+
 - Use present tense
 - Limit first line to 50 characters
 - Separate subject from body with blank line
@@ -196,7 +208,7 @@ git push origin feature/your-prompt-name
 
 ### 5. Open Pull Request
 
-1. Go to https://github.com/Stijnman/hermes-prompts
+1. Go to <https://github.com/Stijnman/hermes-prompts>
 2. Click "New Pull Request"
 3. Select your fork and feature branch
 4. Fill in PR template
@@ -217,7 +229,7 @@ git push origin feature/your-prompt-name
 - [ ] Prompt improvement
 - [ ] Documentation update
 - [ ] Bug fix
-- [ ] Other: _______________
+- [ ] Other: **\*\***\_\_\_**\*\***
 
 ## Testing
 
@@ -257,10 +269,12 @@ git push origin feature/your-prompt-name
 ## 🛠️ Maintenance
 
 ### Versioning
+
 - **MINOR**: New prompts or significant improvements
 - **PATCH**: Bug fixes and documentation updates
 
 ### Organization
+
 - Keep prompts well-organized by category
 - Maintain consistent formatting
 - Update cross-references
@@ -268,6 +282,6 @@ git push origin feature/your-prompt-name
 
 ---
 
-*Thank you for contributing! Your help makes this library better for everyone.*
+_Thank you for contributing! Your help makes this library better for everyone._
 
-*Last updated: September 11, 2026*
+_Last updated: September 11, 2026_

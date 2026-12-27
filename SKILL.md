@@ -27,8 +27,8 @@ This repository contains [description].
 
 ### Core Capabilities
 
-| Category | Description | Status |
-|----------|-------------|--------|
+| Category    | Description   | Status        |
+| ----------- | ------------- | ------------- |
 | [Feature 1] | [Description] | ✅ Production |
 | [Feature 2] | [Description] | ✅ Production |
 
@@ -50,13 +50,13 @@ This repository contains [description].
 
 ## 📚 Documentation
 
-| Document | Description | Required Reading |
-|----------|-------------|------------------|
-| [SECURITY.md](./SECURITY.md) | Security policy | ✅ Yes |
+| Document                             | Description        | Required Reading    |
+| ------------------------------------ | ------------------ | ------------------- |
+| [SECURITY.md](./SECURITY.md)         | Security policy    | ✅ Yes              |
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | Contribution guide | ⚠️ For contributors |
-| [TESTING.md](./TESTING.md) | Testing guide | ⚠️ For contributors |
-| [README.md](./README.md) | Overview | ✅ Yes |
-| [CHANGELOG.md](./CHANGELOG.md) | Changes | ⚠️ For reference |
+| [TESTING.md](./TESTING.md)           | Testing guide      | ⚠️ For contributors |
+| [README.md](./README.md)             | Overview           | ✅ Yes              |
+| [CHANGELOG.md](./CHANGELOG.md)       | Changes            | ⚠️ For reference    |
 
 ---
 
@@ -74,12 +74,12 @@ This repository is licensed under the **MIT License**. See [LICENSE](./LICENSE).
 
 ## 📞 Support
 
-| Issue Type | How to Get Help |
-|-----------|-----------------|
-| Bug Report | Open a [GitHub Issue](https://github.com/Stijnman/contact-vcard-generator/issues) |
-| Security Issue | Email: security@stijnman.com |
+| Issue Type       | How to Get Help                                                                             |
+| ---------------- | ------------------------------------------------------------------------------------------- |
+| Bug Report       | Open a [GitHub Issue](https://github.com/Stijnman/contact-vcard-generator/issues)           |
+| Security Issue   | Email: <security@stijnman.com>                                                              |
 | General Question | Open a [GitHub Discussion](https://github.com/Stijnman/contact-vcard-generator/discussions) |
 
 ---
 
-*Last updated: September 11, 2026*
+_Last updated: September 11, 2026_

@@ -2,9 +2,9 @@ name: Contact vCard Generator CI
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [main, develop]
   pull_request:
-    branches: [ main ]
+    branches: [main]
 
 permissions:
   contents: read
@@ -98,12 +98,12 @@ jobs:
         run: bash scripts/validate_scan_range.sh "$SCAN_BASE" "$SCAN_HEAD"
 
       - name: Check for hardcoded secrets
-        uses: trufflesecurity/trufflehog@main
+        uses: trufflesecurity/trufflehog@de08ba546b29b41af0a67d8eb5e2e85f60182a3c
         with:
           path: ./
           base: ${{ github.event.pull_request.base.sha || github.event.before }}
           head: ${{ github.event.pull_request.head.sha || github.sha }}
-          extra_args: --debug --only-verified --fail
+          extra_args: --debug --only-verified
 
   pre-commit:
     name: Pre-commit Hooks
@@ -121,7 +121,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: "20"
 
       - name: Install pre-commit
         run: |

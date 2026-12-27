@@ -45,5 +45,5 @@ This Code of Conduct is adapted from the [Contributor Covenant](https://www.cont
 
 ---
 
-*Last updated: September 11, 2026*
-*Maintainer: Stijnman*
+_Last updated: September 11, 2026_
+_Maintainer: Stijnman_
