@@ -1,9 +1,9 @@
+---
 name: Feature Request
 about: Suggest a new feature or improvement for Competitor Researcher
 title: "[FEATURE] "
 labels: enhancement
-assignees: ''
-
+assignees: ""
 ---
 
 year: 2026

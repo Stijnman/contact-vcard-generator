@@ -1,9 +1,9 @@
+---
 name: Bug Report
 about: Report a bug or issue with Competitor Researcher
 title: "[BUG] "
 labels: bug
-assignees: ''
-
+assignees: ""
 ---
 
 year: 2026
@@ -45,7 +45,7 @@ If applicable, add screenshots to help explain the problem.
 
 ### Error Details
 
-```
+```text
 Paste any error messages or console output here:
 ```
 
